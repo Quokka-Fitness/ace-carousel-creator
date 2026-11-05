@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "carousel-creator": {
+      "type": "http",
+      "url": "https://mcp.quokka.software/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "quokka-software",
+  "description": "Claude plugins for ACE: Aesthetic Carousel Editor",
+  "owner": {
+    "name": "Quokka Tech L.L.C-FZ",
+    "email": "support@quokka.software"
+  },
+  "plugins": [
+    {
+      "name": "ace-carousel-creator",
+      "source": "./",
+      "description": "Create editable carousels and export them to ACE: Aesthetic Carousel Editor.",
+      "category": "creativity"
+    }
+  ]
+}

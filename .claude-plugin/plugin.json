@@ -1,0 +1,23 @@
+{
+  "name": "ace-carousel-creator",
+  "displayName": "ACE Carousel Creator",
+  "version": "0.2.0",
+  "description": "Create editable carousels and export them to ACE: Aesthetic Carousel Editor.",
+  "author": {
+    "name": "Quokka Tech L.L.C-FZ",
+    "email": "support@quokka.software",
+    "url": "https://quokka.software/"
+  },
+  "homepage": "https://quokka.software/",
+  "repository": "https://github.com/Quokka-Fitness/ace-carousel-creator",
+  "keywords": [
+    "ACE",
+    "carousels",
+    "editable projects",
+    "photo collages"
+  ],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://quokka.software/support",
+  "privacyPolicyUrl": "https://mcp.quokka.software/privacy",
+  "termsOfServiceUrl": "https://mcp.quokka.software/terms"
+}
