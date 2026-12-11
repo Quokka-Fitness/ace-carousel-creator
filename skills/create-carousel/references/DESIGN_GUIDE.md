@@ -10,6 +10,7 @@ Choose native elements by purpose:
 |---|---|---|
 | Polaroid, film, stamp, torn-paper photo treatment | frame with a real catalog preset | Fixed aspect and window geometry; retain every photo slot |
 | Aligned photo gallery or contact sheet | grid.cells from a complete grid recipe | Photos only; no text children, rotation or layer shadow |
+| One photo in a frame or mat of any color | `blank` grid recipe: the photo in its one cell; `outside` is the frame width, `color` its color, `corner` optional | One editable unit with a replaceable photo slot; no rotation or layer shadow |
 | White or dark photo outline | image.border | Only FFFFFF and 1F1F1F survive editor save as intended |
 | Geometric outline | shape with fill: null and stroke | Stroke extends outside the contour |
 | Custom colored mat, shadow, independent tilted card | shape plus image when needed | Preserve the reason in the working plan; this can be a valid design |
@@ -20,7 +21,7 @@ Choose native elements by purpose:
 | Mix a single photo, text block or shape with its backdrop | blendMode on that layer | Different mode list from blender; not available on every layer type |
 | Type-led slide | Native text and appropriate shapes | A photo grid or decorative frame is optional |
 
-A photo grid is not a typography grid. Plan text alignment, margins and rhythm independently. For frame or grid, obtain a complete catalog entry and ready coordinates before composing; never invent grid.preset. Use null for intentional empty photo slots, and real supplied asset keys otherwise.
+A photo grid is not a typography grid. Plan text alignment, margins and rhythm independently. For frame or grid, obtain a complete catalog entry and ready coordinates before composing; never invent grid.preset. Use null for intentional empty photo slots, and real supplied asset keys otherwise. Supplied photographs — asset_files from the chat or photo_uploads — go into grid cells and frame windows exactly as into image layers.
 
 When several visual styles are requested, vary composition, type hierarchy, photo scale/crop, density and decorative language. Palette changes alone do not establish distinct styles. Repeated brand templates and explicit user references take priority over novelty. Do not maximize layer-type counts or add effects merely to demonstrate DSL coverage.
 
