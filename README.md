@@ -9,28 +9,9 @@ Turn a topic, your draft copy, or your own photos into an editable carousel for 
 - Your own photographs packaged inside the project when your client can upload selected files and you approve sending them to Quokka.
 - Your own TTF/OTF fonts embedded in the project the same way, unchanged, so the text keeps its typeface on every device. Fonts whose licence forbids embedding are refused.
 
-## Install
+## Example
 
-**Claude Code.** Run this inside a session:
-
-```
-/plugin install ace-carousel-creator --marketplace Quokka-Fitness/ace-carousel-creator
-```
-
-Or from your shell:
-
-```sh
-claude plugin marketplace add Quokka-Fitness/ace-carousel-creator
-claude plugin install ace-carousel-creator@quokka-software
-```
-
-Enable the carousel-creator connector. All project creation requires an internet connection.
-
-**claude.ai and Cowork.** Add ACE Carousel Creator from the directory on claude.ai. A plugin added there is also available in your Claude Code sessions.
-
-## Use it
-
-Ask in your own words, for example: *Create a 4-slide 4:5 carousel for ACE about my morning run, with ~/Desktop/run.jpg on the first slide.* You can also start it with `/ace-carousel-creator:create-carousel`. Claude returns a `.carousel` file; open it on your iPhone or iPad and import it in ACE.
+Ask Claude to “Create a four-slide portrait carousel about my morning run. Use my photo on the cover and leave room for a route map on slide three.” Open the resulting `.carousel` project in ACE on your iPhone or iPad.
 
 ## What the plugin runs and sends
 
@@ -54,4 +35,4 @@ If you approve a photo upload, Claude sends the selected originals to Quokka usi
 
 ## License
 
-Proprietary. You may install and run the plugin unmodified; see [LICENSE](LICENSE) for the terms.
+See [LICENSE](LICENSE) for the proprietary license terms.
