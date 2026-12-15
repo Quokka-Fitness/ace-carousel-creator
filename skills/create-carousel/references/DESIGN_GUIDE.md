@@ -9,11 +9,11 @@ Choose native elements by purpose:
 | Purpose | Prefer | Important limits |
 |---|---|---|
 | Polaroid, film, stamp, torn-paper photo treatment | frame with a real catalog preset | Fixed aspect and window geometry; retain every photo slot |
-| Aligned photo gallery or contact sheet | grid.cells from a complete grid recipe | Photos only; no text children, rotation or layer shadow |
-| One photo in a frame or mat of any color | `blank` grid recipe: the photo in its one cell; `outside` is the frame width, `color` its color, `corner` optional | One editable unit with a replaceable photo slot; no rotation or layer shadow |
+| Aligned photo gallery or contact sheet, upright or tilted | grid.cells from a complete grid recipe; `rotate` tilts the whole grid | Photos only; no text children or layer shadow. Cells cannot tilt individually. A non-zero `rotate` adds `grid.rotate`; never tilt a slide-strip panorama |
+| One photo in a frame or mat of any color, upright or tilted | `blank` grid recipe: the photo in its one cell; `outside` is the frame width, `color` its color, `corner` optional, `rotate` tilts photo and mat together | One editable unit with a replaceable photo slot; no layer shadow |
 | White or dark photo outline | image.border | Only FFFFFF and 1F1F1F survive editor save as intended |
 | Geometric outline | shape with fill: null and stroke | Stroke extends outside the contour |
-| Custom colored mat, shadow, independent tilted card | shape plus image when needed | Preserve the reason in the working plan; this can be a valid design |
+| Mat with a shadow, gradient or stroke; a photo tilted differently from its mat | shape plus image when needed | Preserve the reason in the working plan; this can be a valid design |
 | Freely overlapping photos with independent rotations | Separate image/frame layers | Do not force these into a grid |
 | Double exposure with two photos sharing one crop | image.blend | Second source has no independent transform |
 | Mix independently positioned photos or whole compositions | blender between groups | Region and layer order determine the operands; end the effect with a normal blender for an unaffected heading |
